@@ -35,7 +35,7 @@ ENTREGAS
 
 - 📁 [Código Fonte](https://github.com/YeddaYMC/achou.web)
 
-* 📁 [Artigo](https://github.com/YeddaMC/ACHOU-_Projeto_III/wiki/Artigo-%E2%80%90-A-ECONOMIA-DE-PROXIMIDADE-E-O-COM%C3%89RCIO-FIGITAL:-DA-CONCEP%C3%87%C3%83O-%C3%80-CONSOLIDA%C3%87%C3%83O-DO-ECOSSISTEMA-ACHOU!)
+* 📁 [Artigo](https://drive.google.com/file/d/1rPd_pkmgofAiSaUvAklLcSQsjQPyag9f/view?usp=sharing)
 * 
 * 📁 [Guia Apresentação](https://github.com/YeddaMC/ACHOU-_Projeto_III/wiki/Guia-Apresenta%C3%A7ao-%E2%80%90-TEMPLATE-DE-PROJETO-III)
 * 
