@@ -46,7 +46,7 @@ ENTREGAS
 
 *Atividades interdisciplinares 
 
- Documentos que estruturam a governança tecnológica e a conformidade legal do piloto na Associação de Moradores Jardim Graciosa: parte das Práticas de Extensão, vinculado à disciplina de Projeto Interdisciplinar III.
+ Documentos relacionados ao piloto para a  Associação de Moradores Jardim Graciosa: parte das Práticas de Extensão, vinculado à disciplina de Projeto Interdisciplinar III.
 
 *  [Artigo - Gestão de Incidentes de Segurança da Informação (Jardim Graciosa)](https://docs.google.com/document/d/1JPmGFtqBQQQF10qWglvI3iSsJr8IYM7YoAR4hFD7e7I/edit?usp=drivesdk)
 *  [Relatório de Impacto à Proteção de Dados (RIPD) - Associação Jardim Graciosa](https://docs.google.com/document/d/1e9fX9yGUYJObg24lBZJEjB1coEodeWEcJGqPnt4_WA0/edit?usp=drivesdk)
