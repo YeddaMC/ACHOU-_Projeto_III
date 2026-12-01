@@ -50,7 +50,7 @@ ENTREGAS
 
 *  [Artigo - Gestão de Incidentes de Segurança da Informação (Jardim Graciosa)](https://drive.google.com/file/d/1_0AroVrj2GnH9e4bn_Er6RFmuB-66sk_/view?usp=sharing)
 *  [Relatório de Impacto à Proteção de Dados (RIPD) - Associação Jardim Graciosa](https://docs.google.com/document/d/1e9fX9yGUYJObg24lBZJEjB1coEodeWEcJGqPnt4_WA0/edit?usp=drivesdk)
-*  [Planejamento Estratégico:](https://docs.google.com/document/d/1sySIjV_ETyg4WLtFBV6uBSiuYAH6rdsV/edit?usp=sharing&ouid=104271530414606897574&rtpof=true&sd=true)
+*  [Planejamento Estratégico:](https://drive.google.com/drive/u/0/folders/1Vqk-iFsgfkTW9bIn9N08iLWRurisT7sA)
 
 <hr style="height:4px; border:none; color:#000; background-color:#000;">
 <hr style="height:4px; border:none; color:#000; background-color:#000;">
